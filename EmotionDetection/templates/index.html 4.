@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Detector</title>
+</head>
+<body>
+    <h1>Emotion Detection</h1>
+    <form action="/emotionDetector">
+        <label for="textToAnalyze">Enter text:</label>
+        <input type="text" id="textToAnalyze" name="textToAnalyze">
+        <button type="submit">Analyze</button>
+    </form>
+</body>
+</html>
